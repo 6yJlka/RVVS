@@ -3,6 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/RVVS.iml" filepath="$PROJECT_DIR$/.idea/RVVS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/rmi2026/rmi2026.iml" filepath="$PROJECT_DIR$/rmi2026/rmi2026.iml" />
       <module fileurl="file://$PROJECT_DIR$/sockets/sockets.iml" filepath="$PROJECT_DIR$/sockets/sockets.iml" />
     </modules>
   </component>
